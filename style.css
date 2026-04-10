@@ -1,0 +1,197 @@
+/* =========================================
+   ESTILOS GENERALES
+   ========================================= */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #24282f;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 { color: #00ff00; }
+.oculto { display: none; }
+.mensaje-error { font-size: 1.2rem; color: #ff4c4c; width: 100%; }
+
+/* =========================================
+   PANTALLA DE LOGIN
+   ========================================= */
+.body-login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.contenedor-login {
+    background-color: #3c3e44;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    text-align: center;
+    width: 300px;
+}
+
+.img-login {
+    width: 100px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 3px solid #00ff00;
+}
+
+.input-login {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 1rem;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    background-color: #00ff00;
+    color: #24282f;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-login:hover { background-color: #00cc00; }
+.error-login { color: #ff4c4c; margin-top: 15px; font-size: 0.9rem; }
+
+/* =========================================
+   PÁGINA PRINCIPAL (BUSCADOR Y CARTAS)
+   ========================================= */
+.buscador {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#input-busqueda {
+    padding: 10px 15px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    width: 300px;
+    max-width: 80%;
+}
+
+#btn-buscar {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #00ff00;
+    color: #24282f;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#btn-buscar:hover { background-color: #00cc00; }
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.carta {
+    background-color: #3c3e44;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    overflow: hidden;
+    width: 250px;
+    text-align: left;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.carta:hover { transform: scale(1.05); }
+.carta img { width: 100%; height: auto; display: block; }
+.info-carta { padding: 15px; }
+.info-carta h3 { margin: 0 0 10px; font-size: 1.2rem; }
+.info-carta p { margin: 5px 0; font-size: 0.9rem; color: #ccc; }
+
+/* =========================================
+   PÁGINA DE DETALLES
+   ========================================= */
+.cabecera-detalle {
+    text-align: left;
+    padding: 20px;
+}
+
+#btn-volver {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #3c3e44;
+    color: white;
+    border: 2px solid #00ff00;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+#btn-volver:hover {
+    background-color: #00ff00;
+    color: #24282f;
+}
+
+.contenedor-detalle {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.tarjeta-gigante {
+    background-color: #3c3e44;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    display: flex;
+    max-width: 800px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.tarjeta-gigante img {
+    width: 50%;
+    object-fit: cover;
+}
+
+.info-gigante {
+    padding: 30px;
+    text-align: left;
+    width: 50%;
+}
+
+.info-gigante h2 {
+    color: #00ff00;
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+.info-gigante p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+    color: #ccc;
+}
+
+/* Responsividad para móviles en la página de detalles */
+@media (max-width: 768px) {
+    .tarjeta-gigante { flex-direction: column; }
+    .tarjeta-gigante img { width: 100%; }
+    .info-gigante { width: 100%; box-sizing: border-box; }
+}

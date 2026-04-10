@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Rick and Morty</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="body-login">
+
+    <div class="contenedor-login">
+        <img src="https://rickandmortyapi.com/api/character/avatar/1.jpeg" alt="Rick" class="img-login">
+        
+        <h2>Iniciar Sesión</h2>
+        
+        <input type="text" id="usuario" placeholder="Usuario" class="input-login">
+        <input type="password" id="clave" placeholder="Contraseña" class="input-login">
+        
+        <button id="btn-login" class="btn-login">Entrar</button>
+        
+        <p id="mensaje-error" class="error-login oculto">Usuario o contraseña incorrectos</p>
+    </div>
+
+    <script>
+        const btnLogin = document.getElementById('btn-login');
+        const inputUsuario = document.getElementById('usuario');
+        const inputClave = document.getElementById('clave');
+        const mensajeError = document.getElementById('mensaje-error');
+
+        btnLogin.addEventListener('click', () => {
+            if (inputUsuario.value === 'admin' && inputClave.value === 'admin') {
+                // AQUÍ ESTÁ EL CAMBIO: Ahora envía a la página correcta
+                window.location.href = 'personajes.html';
+            } else {
+                mensajeError.classList.remove('oculto');
+            }
+        });
+
+        inputClave.addEventListener('keypress', (evento) => {
+            if (evento.key === 'Enter') {
+                btnLogin.click();
+            }
+        });
+    </script>
+</body>
+</html>
